@@ -1,0 +1,1 @@
+{"uuid":"6b4551a5-a75c-4b69-912b-18f28ef4e902","name":"Создание заказа с цветами: оба цвета","children":["788adb08-3778-4670-ab12-4dab3f2b4133"],"befores":[{"name":"setUp","status":"passed","stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1775991593330,"stop":1775991593330}],"afters":[],"start":1775991593329,"stop":1775991593514}

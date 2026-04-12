@@ -1,0 +1,1 @@
+{"uuid":"53f1d161-877a-45cd-aa5a-b4ee350e77ef","name":"Получение списка заказов","children":["4fd703d7-b5ca-4798-98c3-5755f568e1f5"],"befores":[{"name":"setUp","status":"passed","stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1775991593662,"stop":1775991593662}],"afters":[],"start":1775991593661,"stop":1775991604804}
